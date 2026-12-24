@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ef6c35">
+    <title>Shahed Drinks & Snacks | Bulk Booking</title>
+    <meta name="description" content="Bulk drinks and snacks for meetings, parties and events.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Shahed home">
+          <span class="brand-mark">S</span>
+          <span>Shahed <small>Drinks & Snacks</small></span>
+        </a>
+        <div class="nav-actions">
+          <a class="phone" href="tel:+910000000000">+91 00000 00000</a>
+          <button class="cart-button" id="cartButton" type="button" aria-label="Open cart">
+            Cart <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content container">
+          <p class="eyebrow">Bulk orders delivered fresh</p>
+          <h1>Good times start<br>with <span>great snacks.</span></h1>
+          <p class="hero-copy">Easy bulk ordering for office meetings, parties and celebrations. Fresh picks, packed neatly, delivered on time.</p>
+          <a class="primary-button" href="#menu">Explore menu <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="cup cup-back"></div>
+          <div class="cup cup-front"><span>SHAHED</span></div>
+          <div class="snack-box"><span>SNACKS</span></div>
+          <div class="leaf leaf-one"></div>
+          <div class="leaf leaf-two"></div>
+        </div>
+      </section>
+
+      <section class="menu-section container" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Popular picks</p>
+            <h2>What are you craving?</h2>
+          </div>
+          <div class="filters" aria-label="Menu filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="drinks">Drinks</button>
+            <button class="filter" type="button" data-filter="snacks">Snacks</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-panel">
+        <div class="cart-header">
+          <h2>Your order</h2>
+          <button id="closeCart" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+          <button class="checkout-button" id="checkoutButton" type="button">Request bulk order</button>
+        </div>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
